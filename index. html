@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Japneet ❤️</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:black;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* LOCK SCREEN */
+
+#lockscreen{
+    position:fixed;
+    width:100%;
+    height:100vh;
+    background:black;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    z-index:1000;
+}
+
+#lockscreen h1{
+    margin-bottom:20px;
+    color:#ff4d6d;
+    font-size:35px;
+}
+
+#password{
+    padding:12px;
+    width:220px;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    text-align:center;
+    font-size:18px;
+}
+
+button{
+    margin-top:15px;
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    background:#ff4d6d;
+    color:white;
+    cursor:pointer;
+    font-size:18px;
+}
+
+/* MAIN */
+
+#main{
+    display:none;
+}
+
+/* HERO SECTION */
+
+.video-container{
+    position:relative;
+    width:100%;
+    height:100vh;
+    overflow:hidden;
+}
+
+.bgvideo{
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transform:translate(-50%,-50%);
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.45);
+}
+
+/* CONTENT */
+
+.content{
+    position:relative;
+    z-index:2;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.content h1{
+    font-size:55px;
+    color:white;
+    text-shadow:0 0 15px pink;
+}
+
+.content p{
+    margin-top:10px;
+    font-size:22px;
+}
+
+/* GALLERY */
+
+.gallery{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.gallery h2{
+    margin-bottom:30px;
+    color:#ff4d6d;
+    font-size:35px;
+}
+
+.gallery-images{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.gallery-images img{
+    width:250px;
+    height:320px;
+    object-fit:cover;
+    margin:10px;
+    border-radius:20px;
+    transition:0.3s;
+}
+
+.gallery-images img:hover{
+    transform:scale(1.05);
+}
+
+/* VIDEO SECTION */
+
+.memory-video{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.memory-video h2{
+    margin-bottom:25px;
+    color:#ff4d6d;
+    font-size:35px;
+}
+
+.memory-video video{
+    width:85%;
+    max-width:800px;
+    border-radius:20px;
+}
+
+/* FINAL MESSAGE */
+
+.final{
+    padding:80px 20px;
+    text-align:center;
+    font-size:35px;
+    color:white;
+    text-shadow:0 0 10px pink;
+}
+
+/* HEARTS */
+
+.heart{
+    position:fixed;
+    bottom:-20px;
+    color:pink;
+    animation:float 4s linear forwards;
+    pointer-events:none;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(0);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .content h1{
+        font-size:38px;
+    }
+
+    .content p{
+        font-size:18px;
+    }
+
+    .gallery-images img{
+        width:170px;
+        height:220px;
+    }
+
+    .final{
+        font-size:25px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- LOCK SCREEN -->
+
+<div id="lockscreen">
+
+    <h1>Enter Password ❤️</h1>
+
+    <input type="password" id="password" placeholder="Enter Password">
+
+    <button onclick="unlockSite()">Unlock</button>
+
+</div>
+
+<!-- MAIN WEBSITE -->
+
+<div id="main">
+
+    <!-- BACKGROUND MUSIC -->
+
+    <audio id="bgmusic" loop>
+        <source src="music.mp3" type="Diatance love.mp3">
+    </audio>
+
+    <!-- HERO -->
+
+    <section class="video-container">
+
+        <video class="bgvideo" autoplay muted loop playsinline>
+            <source src="background-video.mp4" type="2.mp4">
+        </video>
+
+        <div class="overlay"></div>
+
+        <div class="content">
+
+            <h1>❤️ Happy Birthday Japneet ❤️</h1>
+
+            <p>Made with love by Deepshikha 💖</p>
+
+        </div>
+
+    </section>
+
+    <!-- PHOTOS -->
+
+    <section class="gallery">
+
+        <h2>Our Beautiful Memories 📸</h2>
+
+        <div class="gallery-images">
+
+            <img src="20.jpeg" alt="">
+            <img src="19.jpeg" alt="">
+            <img src="25.jpeg" alt="">
+            <img src="24.jpeg" alt="">
+
+        </div>
+
+    </section>
+
+    <!-- VIDEO -->
+
+    <section class="memory-video">
+
+        <h2>Our Special Video 🎬</h2>
+
+        <video controls>
+
+            <source src="memory-video.mp4" type="1.mp4">
+
+        </video>
+
+    </section>
+
+    <!-- FINAL MESSAGE -->
+
+    <section class="final">
+
+        ❤️ May u get what u want in ur life ❤️
+
+    </section>
+
+</div>
+
+<script>
+
+/* PASSWORD */
+
+function unlockSite(){
+
+    let password = document.getElementById("password").value;
+
+    if(password === "25"){
+
+        document.getElementById("lockscreen").style.display = "none";
+
+        document.getElementById("main").style.display = "block";
+
+        /* AUTO PLAY MUSIC */
+
+        let music = document.getElementById("bgmusic");
+
+        music.play();
+
+    }
+
+    else{
+
+        alert("Wrong Password ❤️");
+
+    }
+}
+
+/* FLOATING HEARTS */
+
+function createHeart(){
+
+    const heart = document.createElement("div");
+
+    heart.classList.add("heart");
+
+    heart.innerHTML = "❤️";
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize = (Math.random() * 15 + 15) + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+
+        heart.remove();
+
+    }, 4000);
+}
+
+/* LOWER CPU USAGE */
+
+setInterval(createHeart, 800);
+
+</script>
+
+</body>
+</html>
